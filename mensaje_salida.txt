@@ -1,0 +1,4 @@
+=== SALIDA A ARCHIVO TXT ===
+Fecha: 2025-10-26 03:13:35
+Mensaje: Este es un mensaje de prueba del sistema
+==================================================
